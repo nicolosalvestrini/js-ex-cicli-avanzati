@@ -19,3 +19,13 @@ for (const i in libri) {
     }
     console.log(`libro ${i} numero proprietà ${count}`)
 }
+
+const numeri = [5, 12, 8, 20, 7, 3, 10];
+
+for (let index = 0; index < numeri.length; index++) {
+    const elemento = numeri[index];
+
+    if (elemento % 2 === 0) {
+        console.log(elemento)
+    }
+}
